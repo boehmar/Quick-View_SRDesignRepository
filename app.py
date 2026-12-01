@@ -1,8 +1,15 @@
 import os
 import sys
 import threading
-from backend import app
-import webview
+
+# A windowed (no console) exe has no stdout/stderr, and Flask/werkzeug crash if they are None.
+if sys.stdout is None:
+    sys.stdout = open(os.devnull, "w")
+if sys.stderr is None:
+    sys.stderr = open(os.devnull, "w")
+
+from backend import app  # noqa: E402
+import webview  # noqa: E402
 
 
 def get_file_path(filename):

@@ -52,7 +52,10 @@ EXTERNAL = {
     "Dropbox": get_dropbox_status,
 }
 
-INTERNAL_CONFIG = os.path.join(BASE_DIR, "internal_services.json")
+# internal_services.json lives next to the .exe when packaged (the exe's own bundle is a
+# temporary folder that is wiped on every launch), or next to this file when run from source.
+APP_DIR = os.path.dirname(sys.executable) if getattr(sys, "frozen", False) else BASE_DIR
+INTERNAL_CONFIG = os.path.join(APP_DIR, "internal_services.json")
 
 EXTERNAL_TTL = 60  # seconds: don't hammer status APIs when the user mashes Refresh
 _cache: dict = {}  # service name -> (timestamp, card)

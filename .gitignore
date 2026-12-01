@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 internal_services.json
+build/
+dist/
+*.spec
