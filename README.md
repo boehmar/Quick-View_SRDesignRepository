@@ -16,3 +16,4 @@ Ex. 9/28/26 2:13pm - Alex added a brief description to the ReadME.MD file explai
 11/9/26 ~2:00pm - Alex committed the new file diagnostic_engine.py.
 11/9/26 ~5:00pm - Alex committed changes to the diagnostic engine to hopefully produce a better output.
 11/9/26 7:00 pm - Alex committed the new file simply_check.py as an alternative to diagnostic_engine.py if needed.
+12/1/26 4pm - Andrew updated backend.py to use network_monitoring, the external monitors, and internal monitoring. Added tests/ folder, requirements.txt, and .gitignore.

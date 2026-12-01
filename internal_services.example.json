@@ -1,0 +1,8 @@
+[
+  {
+    "service_name": "Example Internal Site",
+    "hostname": "intranet.example.edu",
+    "url": "https://intranet.example.edu",
+    "timeout": 5
+  }
+]
